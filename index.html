@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Notaciones</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Notaciones</h1>
+    <p>Escribe una expresión en infija, prefija o postfija y obtén todo:</p>
+    
+    <input type="text" id="input" placeholder="Ej: 3 + 4 * 2 o + 3 * 4 2 o 3 4 2 * +" />
+    <button onclick="procesar()">Calcular</button>
+
+    <div class="resultados">
+      <p><strong>Notación detectada:</strong> <span id="tipo"></span></p>
+      <p><strong>Infija:</strong> <span id="infija"></span> <small><span id="time-infija"></span></small></p>
+      <p><strong>Prefija:</strong> <span id="prefija"></span> <small><span id="time-prefija"></span></small></p>
+      <p><strong>Postfija:</strong> <span id="postfija"></span> <small><span id="time-postfija"></span></small></p>
+      <p><strong>Resultado:</strong> <span id="resultado"></span> <small><span id="time-resultado"></span></small></p>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
